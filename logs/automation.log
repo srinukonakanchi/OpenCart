@@ -1,0 +1,31 @@
+11:22:20.138 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details
+11:22:21.837 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Customer Details
+11:22:21.880 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Test Case Finished ***
+11:22:25.700 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+11:22:27.790 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+11:27:26.130 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkSpace\Automation\OpenCart\grouping.xml
+
+11:27:31.733 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on  Register link ***
+11:27:31.735 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details
+11:27:33.523 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Customer Details
+11:27:33.558 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Test Case Finished ***
+11:27:37.374 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+11:27:39.679 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+16:57:27.759 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkSpace\Automation\OpenCart\grouping.xml
+
+16:57:34.333 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on  Register link ***
+16:57:34.337 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details
+16:57:36.621 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Customer Details
+16:57:36.659 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Test Case Finished ***
+16:57:40.255 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+16:57:42.671 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+17:12:46.425 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkSpace\Automation\OpenCart\grouping.xml
+
+17:12:52.058 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Clicked on  Register link ***
+17:12:52.061 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details
+17:12:53.730 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Customer Details
+17:12:53.786 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Test Case Finished ***
+17:12:58.384 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
